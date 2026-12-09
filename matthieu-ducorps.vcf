@@ -1,0 +1,18 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Ducorps;Matthieu;;;
+FN:Matthieu Ducorps
+ORG:Ducorporation
+TITLE:Systems Engineer
+NOTE:Systems Engineer / Open Source / Rust
+item1.URL:https://vagrantin.github.io/blog/
+item1.X-ABLabel:Blog
+item2.URL:https://www.linkedin.com/in/matthieu-ducorps
+item2.X-ABLabel:LinkedIn
+item3.URL:https://git.sr.ht/~vagrantin
+item3.X-ABLabel:SourceHut
+item4.URL:https://xcp-hl.org/
+item4.X-ABLabel:XCP-HL
+item5.URL:https://vagrantin.github.io/meishi/
+item5.X-ABLabel:Card
+END:VCARD
